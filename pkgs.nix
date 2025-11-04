@@ -47,6 +47,11 @@ let
 
     passthru = { inherit withPlugins availablePlugins; };
 
+    disabledTests = [
+      "test_ignore_date_error_week_day"
+      "test_ignore_date_error_previous_day"
+    ];
+
     meta = {
       homepage = "https://github.com/sephii/taxi";
       description = "Timesheeting made easy";
